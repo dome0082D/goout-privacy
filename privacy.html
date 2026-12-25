@@ -161,7 +161,7 @@
 <main>
 <section id="privacy">
 <h1>Informativa sulla privacy</h1>
-<p class="data">Ultimo aggiornamento: 21 dicembre 2026</p>
+<p class="data">Ultimo aggiornamento: 25 dicembre 2026</p>
 <h2>1. CHI TRATTA I TUOI DATI</h2>
 <p>Titolare del trattamento: Domenico Antonelli</p>
 <p>Persona fisica, nessuna partita IVA. Recapiti: <a href="mailto:sales@gruppogoout.com">sales@gruppogoout.com</a> — gruppogoout.com</p>
@@ -175,21 +175,26 @@
 <li>data di nascita (serve a verificare l'età minima e le fasce d'età degli eventi);</li>
 <li>numero di telefono, se scegli di inserirlo (facoltativo);</li>
 <li>foto del profilo (necessaria: chi ti incontra a un evento deve poterti riconoscere);</li>
-<li>biografia, se scegli di inserirla (facoltativa);</li>
+<li>città o paese dove vivi: serve a mostrarti gli eventi vicini a te;</li>
+<li>biografia e interessi, se scegli di inserirli (facoltativi);</li>
 <li>se usi la sezione Dating, se sei uomo o donna: serve al filtro con cui ognuno sceglie chi vedere. Chi scegli di vedere tu (donne, uomini o tutti) resta salvato solo sul tuo telefono: serve a mostrarti le persone e sui nostri server non viene conservato;</li>
+<li>le persone a cui metti mi piace nel Dating e quelle che scegli di non vedere, e i saluti e le risposte che mandi nel Match del giorno;</li>
 <li>eventi che crei, con luogo, data, descrizione e foto di copertina;</li>
-<li>eventi a cui partecipi;</li>
+<li>eventi a cui partecipi, le presenze confermate, il livello e i badge;</li>
+<li>gli eventi di cui apri la scheda, e in che giorno: chi organizza vede solo quante persone l'hanno aperta, mai chi;</li>
 <li>foto che aggiungi all'album di un evento a cui hai partecipato;</li>
 <li>sondaggi che crei e risposte che dai ai sondaggi, comprese quelle che scrivi in «Altro»;</li>
-<li>messaggi che invii: privati, nella chat globale e nella chat degli eventi a cui partecipi;</li>
+<li>gruppi di cui fai parte;</li>
+<li>messaggi che invii: privati, nella chat globale, nei gruppi e nella chat degli eventi a cui partecipi, con le foto e i file che alleghi;</li>
 <li>valutazioni e commenti che lasci agli eventi;</li>
-<li>elenco di amicizie, richieste inviate/ricevute e utenti bloccati;</li>
+<li>elenco di amicizie, richieste inviate/ricevute, utenti bloccati e segnalazioni che invii;</li>
+<li>data e ora dell'ultima volta che hai usato l'app: serve a mostrare chi è online;</li>
 <li>prenotazioni nei locali: data, numero di persone, tavolo assegnato, eventuali note e segnalazioni di allergie che scrivi tu;</li>
 <li>pagamenti: importo, data, esito e identificativo della transazione.</li>
 </ul>
 <p>L'accesso è gestito dal servizio di autenticazione di Supabase: la password viene verificata sui suoi server e non è conservata in chiaro da nessuna parte. L'app non ne conserva alcuna copia sul tuo dispositivo.</p>
 <p>Non raccogliamo la tua posizione: GoOut non chiede né usa il GPS.</p>
-<p>Se installi GoOut dal link di un invito, Google Play ci consegna alla prima apertura l'identificativo dell'evento per cui sei stato invitato, e serve solo ad aprirtela: non contiene nulla su di te e non viene conservato.</p>
+<p>Se installi GoOut dal link di un invito, Google Play ci consegna alla prima apertura l'identificativo dell'evento per cui sei stato invitato, e serve solo ad aprirtelo: non contiene nulla su di te e non viene conservato.</p>
 <h2>2-bis. LA VERIFICA DELLA FOTO CON IL SELFIE (FACOLTATIVA)</h2>
 <p>Puoi mettere come foto del profilo qualunque immagine, senza controlli.</p>
 <p>Se vuoi, puoi in più farti un selfie per ottenere il contrassegno di foto verificata: l'app guarda se il viso del selfie è lo stesso della foto che hai scelto. Serve a chi preferisce mostrare che dietro il profilo c'è davvero quella persona, su un'app dove poi ci si incontra dal vivo.</p>
@@ -223,11 +228,16 @@
 <h2>3. DOVE FINISCONO I DATI</h2>
 <p>I dati sono conservati sui server di Supabase (Supabase Inc.), che fornisce l'infrastruttura di database e archiviazione su cui GoOut funziona. Supabase agisce come responsabile del trattamento per conto del titolare. Le comunicazioni fra l'app e il server sono cifrate (HTTPS).</p>
 <p>La password non viene mai trasmessa né conservata in chiaro: la verifica avviene sul server, che restituisce all'app un token temporaneo. Sul tuo dispositivo non resta alcuna copia della password, in nessuna forma.</p>
-<p>Oltre a Supabase, GoOut si appoggia a due altri fornitori, ciascuno solo per quello che serve:</p>
+<p>Oltre a Supabase, GoOut si appoggia ad altri fornitori, ciascuno solo per quello che serve:</p>
 <ul>
 <li>Stripe Payments Europe Ltd — incassa i pagamenti e li gira ai locali. È lui a raccogliere i dati della tua carta, che a noi non arrivano mai. Stripe è titolare autonomo per gli obblighi antiriciclaggio e fiscali che la legge gli impone.</li>
 <li>Google (Firebase Cloud Messaging) — recapita le notifiche al telefono. Riceve l'identificativo tecnico del dispositivo e il testo della notifica, non i tuoi dati di profilo.</li>
+<li>Google Play — vende i GoOut Coin e ci conferma ogni acquisto (vedi il punto 2-quinquies).</li>
+<li>Resend — spedisce le email di GoOut. Riceve il tuo indirizzo email e il testo dell'email.</li>
+<li>OpenStreetMap — fornisce le immagini della mappa. Quando ne apri una riceve l'indirizzo IP del dispositivo e la zona che stai guardando, non chi sei.</li>
+<li>GitHub — ospita il sito e la versione web di GoOut. Se usi GoOut dal browser riceve l'indirizzo IP del dispositivo.</li>
 </ul>
+<p>Quando scrivi un indirizzo per un evento o per un locale, a trovarlo sulla mappa è il servizio del tuo telefono (su Android, di Google), che riceve solo l'indirizzo scritto.</p>
 <p>I tuoi dati non vengono venduti né condivisi con terze parti a scopo commerciale o pubblicitario.</p>
 <p>Altra comunicazione tecnica: l'app scarica il carattere tipografico usato nell'interfaccia dai server di Google Fonts al primo avvio. In quella richiesta Google riceve l'indirizzo IP del dispositivo, come in qualunque visita a un sito web. Non vengono inviati né il tuo nome né altri tuoi dati.</p>
 <h2>4. PERCHÉ LI TRATTIAMO E CON QUALE BASE GIURIDICA</h2>
@@ -240,24 +250,27 @@
 <li>Per conservare la prova di una prenotazione e di una eventuale assenza — legittimo interesse a difendersi da contestazioni di pagamento (art. 6.1.f GDPR).</li>
 <li>Per mandarti le notifiche dell'app e gli avvisi delle liste d'attesa — consenso, che puoi revocare dalle impostazioni del telefono (art. 6.1.a GDPR).</li>
 <li>Per avvisarti quando qualcuno pubblica un evento nelle tre settimane successive, sul telefono o per email se non hai l'app installata — consenso, che puoi revocare da Impostazioni → Preferenze → «Nuovi eventi» (art. 6.1.a GDPR). Al massimo due avvisi a settimana.</li>
-<li>I dati facoltativi (telefono, biografia, foto negli album degli eventi) sono trattati sulla base del tuo consenso: sei libero di non inserirli.</li>
+<li>I dati facoltativi (telefono, biografia, interessi, foto negli album degli eventi) sono trattati sulla base del tuo consenso: sei libero di non inserirli.</li>
 </ul>
 <h2>5. CHI PUÒ VEDERE I TUOI DATI</h2>
 <ul>
-<li>Gli altri utenti vedono il tuo username, nome e cognome, foto del profilo e biografia, gli eventi che organizzi e a cui partecipi, e i messaggi che invii loro.</li>
+<li>Gli altri utenti vedono il tuo username, nome e cognome, età, città, foto del profilo, biografia e interessi, gli eventi che organizzi e a cui partecipi, i gruppi di cui fai parte, il livello e i badge, i giudizi che ricevi, e i messaggi che invii loro. La data di nascita non viene mostrata: si vede solo l'età.</li>
 <li>I messaggi scritti nella chat globale sono visibili a tutti gli utenti iscritti.</li>
-<li>I messaggi della chat di un evento li leggono solo chi lo organizza e chi si è iscritto, più lo Staff. Chi non partecipa vede soltanto quanti messaggi ci sono. Il tuo messaggio lo puoi togliere quando vuoi; si scrive fino a due giorni dopo l'evento, e un mese dopo la chat viene cancellata.</li>
-<li>Le foto dell'album di un evento le vedono solo chi era iscritto a quell'evento, chi lo organizzava e lo Staff. Chi le vede può scaricarle. Puoi togliere le tue quando vuoi.</li>
+<li>I messaggi di un gruppo li leggono tutti gli utenti iscritti a GoOut; ci scrive solo chi fa parte del gruppo.</li>
+<li>I messaggi della chat di un evento li leggono tutti gli utenti iscritti a GoOut; ci scrivono solo chi lo organizza e chi partecipa. Il tuo messaggio lo puoi togliere quando vuoi; si scrive fino a due giorni dopo l'evento, e un mese dopo la chat viene cancellata.</li>
+<li>Le foto dell'album di un evento le vedono tutti gli utenti iscritti a GoOut. Chi le vede può scaricarle. Puoi togliere le tue quando vuoi.</li>
+<li>Chi hai bloccato non legge i tuoi messaggi nei gruppi e nelle chat degli eventi, e tu non leggi i suoi.</li>
 <li>I sondaggi li vedono tutti gli iscritti, con il nome di chi li ha creati. Le risposte sono anonime: gli altri vedono solo quante persone hanno scelto ogni risposta, e il testo delle risposte «Altro» senza nome. La tua risposta la cambi o la togli finché il sondaggio è aperto; un mese dopo la chiusura il sondaggio viene cancellato con tutte le risposte.</li>
 <li>Il tuo numero di telefono non è mai mostrato agli altri utenti, a meno che tu non attivi l'apposita opzione nelle Impostazioni.</li>
-<li>Lo Staff dell'applicazione dispone di un pannello di amministrazione con cui può consultare, modificare ed eliminare i profili, gli eventi e i messaggi — inclusi quelli privati. Questo accesso serve alla moderazione e alla sicurezza del servizio. Se non accetti questa condizione, non usare l'app.</li>
-<li>Esiste un terzo livello, chiamato Host, che apre lo stesso pannello ma solo per guardare: vede l'elenco degli iscritti e la scheda di ciascuno (username, nome, foto, biografia, età, data di iscrizione, e quanti eventi organizza, a quanti partecipa, quanti messaggi ha inviato, quanti amici ha), chi non riceve gli avvisi, le parole vietate, i locali con le loro schede, e gli eventi compresi quelli finiti. Non legge indirizzi email, numeri di telefono, date di nascita, segnalazioni, importi spesi o incassati, né messaggi di nessun tipo, e non può modificare né cancellare niente. L'unica cosa che può fare è invitarti a un evento: ti arriva un avviso con il suo nome, e decidi tu se venire. Se lo hai bloccato, non ti arriva.</li>
+<li>Lo Staff dell'applicazione dispone di un pannello di amministrazione con cui può consultare, modificare ed eliminare i profili, gli eventi e i messaggi — inclusi quelli privati. Questo accesso serve alla moderazione e alla sicurezza del servizio. Se è lo Staff a eliminare un account, restano registrati il nome, lo username e la data. Se non accetti questa condizione, non usare l'app.</li>
+<li>Il ruolo Staff Lite aiuta lo Staff a moderare: apre lo stesso pannello, vede le schede degli iscritti con email e telefono, le segnalazioni e i messaggi, inclusi quelli privati, corregge gli eventi e approva eventi e locali. Non può correggere né togliere i messaggi privati, eliminare account o eventi, né decidere rimborsi e contestazioni.</li>
+<li>Il ruolo Host VIP apre lo stesso pannello ma solo per guardare: vede l'elenco degli iscritti e la scheda di ciascuno (username, nome, foto, biografia, età, data di iscrizione, e quanti eventi organizza, a quanti partecipa, quanti messaggi ha inviato, quanti amici ha), chi non riceve gli avvisi, le parole vietate, i locali con le loro schede, e gli eventi compresi quelli finiti. Non legge indirizzi email, numeri di telefono, date di nascita, segnalazioni, importi spesi o incassati, né messaggi di nessun tipo, e non può modificare né cancellare niente. Può invitarti a un evento, con un avviso con il suo nome, può scriverti anche se non siete amici e può pubblicare un avviso nella Home. Se lo hai bloccato, inviti e messaggi non ti arrivano.</li>
 </ul>
 <h2>6. PER QUANTO TEMPO</h2>
 <p>I dati restano finché non elimini l'account. Da Impostazioni → Elimina account puoi cancellare in modo definitivo il profilo, i messaggi, gli eventi organizzati, le foto che hai messo negli album degli eventi, i sondaggi e le risposte, i messaggi nelle chat degli eventi, le amicizie, le valutazioni e gli avvisi. L'operazione è immediata e</p>
 <p>non è reversibile.</p>
 <p>Se esci dal Dating, si cancella subito anche se sei uomo o donna, e dal telefono con cui esci si cancella chi sceglievi di vedere: se un giorno rientri, te lo chiediamo di nuovo.</p>
-<p>Nota tecnica: dopo l'eliminazione resta registrato, nel solo sistema di autenticazione, il tuo indirizzo email. Serve a impedire che l'account venga ricreato per errore e non è collegato ad alcun altro dato. Puoi chiederne la rimozione scrivendo a <a href="mailto:sales@gruppogoout.com">sales@gruppogoout.com</a>.</p>
+<p>Dopo l'eliminazione restano solo un codice identificativo con la data di iscrizione e quella di chiusura, senza nome né email, e il registro dei GoOut Coin legato allo stesso codice (vedi il punto 2-quinquies). Se hai prenotazioni pagate in un locale, l'account si può eliminare solo dopo averle chiuse: scrivi a <a href="mailto:sales@gruppogoout.com">sales@gruppogoout.com</a>.</p>
 <h2>7. I TUOI DIRITTI</h2>
 <p>Puoi in ogni momento accedere ai tuoi dati, correggerli, cancellarli, limitarne il trattamento, opporti e revocare il consenso ai dati facoltativi. Nell'app puoi farlo direttamente dalla schermata Profilo e da Impostazioni. Per ogni altra richiesta scrivi a <a href="mailto:sales@gruppogoout.com">sales@gruppogoout.com</a>.</p>
 <p>Hai inoltre il diritto di presentare reclamo al Garante per la protezione dei dati personali (www.garanteprivacy.it).</p>
@@ -266,7 +279,7 @@
 <h2>9. NIENTE PUBBLICITÀ, NIENTE PROFILAZIONE</h2>
 <p>L'app non contiene pubblicità, non usa strumenti di analisi del comportamento, non traccia gli utenti fra app o siti diversi e non prende decisioni automatizzate sul tuo conto.</p>
 <h2>10. TRASFERIMENTI FUORI DALL'UNIONE EUROPEA</h2>
-<p>A seconda della regione scelta per il progetto Supabase, i dati possono essere conservati su server situati fuori dallo Spazio Economico Europeo. In tal caso il trasferimento avviene sulla base delle clausole contrattuali standard approvate dalla Commissione Europea.</p>
+<p>I dati sono conservati su server di Supabase che si trovano nell'Unione Europea (Irlanda). Alcuni dei fornitori elencati al punto 3 hanno sede fuori dallo Spazio Economico Europeo: quando un dato arriva a loro, il trasferimento avviene sulla base delle garanzie previste dal GDPR, come le clausole contrattuali standard approvate dalla Commissione Europea.</p>
 <h2>11. MODIFICHE</h2>
 <p>Se questa informativa cambierà, la data in cima verrà aggiornata e la nuova versione sarà visibile in questa stessa schermata.</p>
 </section>
